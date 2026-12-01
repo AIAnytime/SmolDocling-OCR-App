@@ -84,3 +84,11 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## Acknowledgements
 
 This project uses the SmolDocling model from [DS4SD/SmolDocling-256M-preview](https://huggingface.co/ds4sd/SmolDocling-256M-preview).
+
+---
+
+## About AI Anytime
+
+This project is by [AI Anytime](https://aianytime.net). Tutorials are on [YouTube](https://www.youtube.com/@AIAnytime).
+
+Need this in production? See [Agentic OCR](https://aianytime.net/business/agentic-ocr) for document extraction at scale.
